@@ -166,8 +166,6 @@ const projects = [
         year: "2026"
     },
     
-    <br>
-    
     {
         title: {
             en: "Project 04",
@@ -184,8 +182,8 @@ const projects = [
             ru: "Проект 3D-анимации."
         },
 
-        image: "images/project-04.mp4",
-        type: "video",
+        image: "images/project-04.png",
+        type: "image",
         year: "2026"
     }
 
