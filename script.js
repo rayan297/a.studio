@@ -119,7 +119,7 @@ const projects = [
             ru: "Проект 3D-моделирования."
         },
 
-        image: "project-01.png",
+        image: "images/project-01.png",
         type: "image",
         year: "2026"
     },
@@ -140,7 +140,7 @@ const projects = [
             ru: "Проект 3D-визуализации."
         },
 
-        image: "project-02.png",
+        image: "images/project-02.png",
         type: "image",
         year: "2026"
     },
@@ -161,7 +161,7 @@ const projects = [
             ru: "Проект 3D-анимации."
         },
 
-        image: "project-03.mp4",
+        image: "images/project-03.mp4",
         type: "video",
         year: "2026"
     }
