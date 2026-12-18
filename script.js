@@ -164,6 +164,27 @@ const projects = [
         image: "images/project-03.mp4",
         type: "video",
         year: "2026"
+    },
+    
+    {
+        title: {
+            en: "Project 04",
+            ru: "Проект 04"
+        },
+
+        category: {
+            en: "Animation",
+            ru: "Анимация"
+        },
+
+        description: {
+            en: "A 3D animation project.",
+            ru: "Проект 3D-анимации."
+        },
+
+        image: "images/project-04.mp4",
+        type: "video",
+        year: "2026"
     }
 
 ];
