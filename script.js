@@ -166,6 +166,8 @@ const projects = [
         year: "2026"
     },
     
+    <br>
+    
     {
         title: {
             en: "Project 04",
