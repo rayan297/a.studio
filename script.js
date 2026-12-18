@@ -168,25 +168,24 @@ const projects = [
     
     {
         title: {
-            en: "Project 04",
-            ru: "Проект 04"
+            en: "Project 02",
+            ru: "Проект 02"
         },
 
         category: {
-            en: "Animation",
-            ru: "Анимация"
+            en: "Visualization",
+            ru: "Визуализация"
         },
 
         description: {
-            en: "A 3D animation project.",
-            ru: "Проект 3D-анимации."
+            en: "A 3D visualization project.",
+            ru: "Проект 3D-визуализации."
         },
 
         image: "images/project-04.png",
         type: "image",
         year: "2026"
     }
-
 ];
 
 
